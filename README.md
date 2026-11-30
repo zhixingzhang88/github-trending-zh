@@ -8,9 +8,9 @@
 
 [当期原文](https://github.day/zh/daily/2026-11-29)
 
-### 当日摘要
+### 当日解读
 
-GitHub 热门榜第一是 elementalsouls/Claude-BugHunter，当期 +1,367 Star。本站实测单日增长最快的是 pithings/unkernel，+1,266 Star。目录当天首次收录 39 个仓库。
+在本站当天可比较的实测记录中，Star 净增最多的项目属于应用类。elementalsouls/Claude-BugHunter 进入 GitHub 当天的热门榜，排在第 1 位。站内介绍：这是一套自包含的 Claude 技能包，用于漏洞搜寻和外部红队工作。obra/superpowers 进入 GitHub 当天的热门榜，排在第 2 位。站内介绍：面向编程智能体的技能与工作流插件包。
 
 ### GitHub 热门
 

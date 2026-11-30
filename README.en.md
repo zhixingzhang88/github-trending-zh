@@ -8,9 +8,9 @@
 
 [Source edition](https://github.day/daily/2026-11-29)
 
-### Daily summary
+### Today’s edition
 
-elementalsouls/Claude-BugHunter tops GitHub Trending with +1,367 stars this period. The fastest measured riser is pithings/unkernel, up 1,266 stars in a day. The catalog first listed 39 repositories on this date.
+The project with the largest observed Star gain in today’s comparable records belongs to the applications category. elementalsouls/Claude-BugHunter ranked 1 on GitHub’s daily Trending list. Catalog description: This is a self-contained Claude skill bundle for bug hunting and external red-team work. obra/superpowers ranked 2 on GitHub’s daily Trending list. Catalog description: A skill and workflow plugin package for coding agents.
 
 ### GitHub Trending
 

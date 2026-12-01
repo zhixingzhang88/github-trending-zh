@@ -2,57 +2,57 @@
 
 [github.day](https://github.day/zh) independently publishes daily GitHub trending projects, measured star gains and new catalog entries.
 
-[简体中文](README.md) · [Permalink](archive/2026/11/2026-11-29.md) · [Archive](archive/)
+[简体中文](README.md) · [Permalink](archive/2026/11/2026-11-30.md) · [Archive](archive/)
 
-## 2026-11-29 · Daily digest
+## 2026-11-30 · Daily digest
 
-[Source edition](https://github.day/daily/2026-11-29)
+[Source edition](https://github.day/daily/2026-11-30)
 
 ### Today’s edition
 
-The project with the largest observed Star gain in today’s comparable records belongs to the applications category. elementalsouls/Claude-BugHunter ranked 1 on GitHub’s daily Trending list. Catalog description: This is a self-contained Claude skill bundle for bug hunting and external red-team work. obra/superpowers ranked 2 on GitHub’s daily Trending list. Catalog description: A skill and workflow plugin package for coding agents.
+The project with the largest observed Star gain in today’s comparable records belongs to the applications category. stablyai/orca gained 1671 Stars between consecutive daily observations. Catalog description: Orca is an AI development environment that can access Claude Code or Codex. NVIDIA/auto-ontology gained 857 Stars between consecutive daily observations. Catalog description: NVIDIA Auto Ontology is an open codebase that automatically builds ontologies from enterprise metadata.
 
 ### GitHub Trending
 
 | # | Project | Trending period stars | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [elementalsouls/Claude-BugHunter](https://github.day/resources/claude-bughunter) | +1,367 | [Repository](https://github.com/elementalsouls/Claude-BugHunter) |
-| 2 | [obra/superpowers](https://github.day/resources/superpowers) | +819 | [Repository](https://github.com/obra/superpowers) |
-| 3 | [HKUDS/CLI-Anything](https://github.day/resources/cli-anything) | +561 | [Repository](https://github.com/HKUDS/CLI-Anything) |
-| 4 | [jingyaogong/minimind](https://github.day/resources/minimind) | +395 | [Repository](https://github.com/jingyaogong/minimind) |
-| 5 | [cursor/plugins](https://github.day/resources/plugins) | +215 | [Repository](https://github.com/cursor/plugins) |
-| 6 | [firecrawl/firecrawl](https://github.day/resources/firecrawl) | +717 | [Repository](https://github.com/firecrawl/firecrawl) |
-| 7 | [nginx/nginx](https://github.day/resources/nginx) | +135 | [Repository](https://github.com/nginx/nginx) |
-| 8 | [openvinotoolkit/openvino](https://github.day/resources/openvino) | +113 | [Repository](https://github.com/openvinotoolkit/openvino) |
-| 9 | [cathrynlavery/diagram-design](https://github.day/resources/diagram-design) | +495 | [Repository](https://github.com/cathrynlavery/diagram-design) |
-| 10 | [mvanhorn/last30days-skill](https://github.day/resources/last30days-skill) | +513 | [Repository](https://github.com/mvanhorn/last30days-skill) |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.day/resources/claude-bughunter) | +1,221 | [Repository](https://github.com/elementalsouls/Claude-BugHunter) |
+| 2 | [obra/superpowers](https://github.day/resources/superpowers) | +826 | [Repository](https://github.com/obra/superpowers) |
+| 3 | [HKUDS/CLI-Anything](https://github.day/resources/cli-anything) | +622 | [Repository](https://github.com/HKUDS/CLI-Anything) |
+| 4 | [jingyaogong/minimind](https://github.day/resources/minimind) | +353 | [Repository](https://github.com/jingyaogong/minimind) |
+| 5 | [cursor/plugins](https://github.day/resources/plugins) | +175 | [Repository](https://github.com/cursor/plugins) |
+| 6 | [firecrawl/firecrawl](https://github.day/resources/firecrawl) | +655 | [Repository](https://github.com/firecrawl/firecrawl) |
+| 7 | [nginx/nginx](https://github.day/resources/nginx) | +94 | [Repository](https://github.com/nginx/nginx) |
+| 8 | [openvinotoolkit/openvino](https://github.day/resources/openvino) | +101 | [Repository](https://github.com/openvinotoolkit/openvino) |
+| 9 | [cathrynlavery/diagram-design](https://github.day/resources/diagram-design) | +530 | [Repository](https://github.com/cathrynlavery/diagram-design) |
+| 10 | [mvanhorn/last30days-skill](https://github.day/resources/last30days-skill) | +552 | [Repository](https://github.com/mvanhorn/last30days-skill) |
 
 ### Fastest growing
 
 | # | Project | Measured daily star gain | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [pithings/unkernel](https://github.day/resources/unkernel) | +1,266 | [Repository](https://github.com/pithings/unkernel) |
-| 2 | [stablyai/orca](https://github.day/resources/orca) | +1,222 | [Repository](https://github.com/stablyai/orca) |
-| 3 | [elementalsouls/Claude-BugHunter](https://github.day/resources/claude-bughunter) | +1,211 | [Repository](https://github.com/elementalsouls/Claude-BugHunter) |
-| 4 | [morluto/rea](https://github.day/resources/rea) | +1,127 | [Repository](https://github.com/morluto/rea) |
-| 5 | [NVIDIA/auto-ontology](https://github.day/resources/auto-ontology) | +1,117 | [Repository](https://github.com/NVIDIA/auto-ontology) |
-| 6 | [BaaRai/ARTEX](https://github.day/resources/artex-baarai) | +1,097 | [Repository](https://github.com/BaaRai/ARTEX) |
-| 7 | [togg53192-cmd/jailbreaks](https://github.day/resources/jailbreaks) | +1,054 | [Repository](https://github.com/togg53192-cmd/jailbreaks) |
-| 8 | [Reukix/Reloc](https://github.day/resources/reloc) | +981 | [Repository](https://github.com/Reukix/Reloc) |
-| 9 | [obra/superpowers](https://github.day/resources/superpowers) | +839 | [Repository](https://github.com/obra/superpowers) |
-| 10 | [google-gemini/demolab](https://github.day/resources/demolab) | +814 | [Repository](https://github.com/google-gemini/demolab) |
+| 1 | [stablyai/orca](https://github.day/resources/orca) | +1,671 | [Repository](https://github.com/stablyai/orca) |
+| 2 | [elementalsouls/Claude-BugHunter](https://github.day/resources/claude-bughunter) | +1,323 | [Repository](https://github.com/elementalsouls/Claude-BugHunter) |
+| 3 | [google-gemini/demolab](https://github.day/resources/demolab) | +1,210 | [Repository](https://github.com/google-gemini/demolab) |
+| 4 | [BaaRai/ARTEX](https://github.day/resources/artex-baarai) | +1,118 | [Repository](https://github.com/BaaRai/ARTEX) |
+| 5 | [morluto/rea](https://github.day/resources/rea) | +1,090 | [Repository](https://github.com/morluto/rea) |
+| 6 | [CloakHQ/CloakBrowser](https://github.day/resources/cloakbrowser) | +1,014 | [Repository](https://github.com/CloakHQ/CloakBrowser) |
+| 7 | [pingdotgg/t3code](https://github.day/resources/t3code) | +1,001 | [Repository](https://github.com/pingdotgg/t3code) |
+| 8 | [huaotem-bot/GeZi-downloader](https://github.day/resources/gezi-quark-downloader) | +883 | [Repository](https://github.com/huaotem-bot/GeZi-downloader) |
+| 9 | [Ebony-Vinyl/dsh-our-free-model](https://github.day/resources/dsh-our-free-model) | +860 | [Repository](https://github.com/Ebony-Vinyl/dsh-our-free-model) |
+| 10 | [NVIDIA/auto-ontology](https://github.day/resources/auto-ontology) | +857 | [Repository](https://github.com/NVIDIA/auto-ontology) |
 
 ### New listing highlights
 
 | # | Project | Stars shown in the edition | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [cbrock84/headcount](https://github.day/resources/headcount) | 2,577 | [Repository](https://github.com/cbrock84/headcount) |
-| 2 | [anomalyco/opencode-rune](https://github.day/resources/opencode-rune) | 1,187 | [Repository](https://github.com/anomalyco/opencode-rune) |
-| 3 | [StashDock/StashDock](https://github.day/resources/stashdock) | 806 | [Repository](https://github.com/StashDock/StashDock) |
-| 4 | [sol1560/Captae](https://github.day/resources/captae) | 763 | [Repository](https://github.com/sol1560/Captae) |
-| 5 | [dazacode/vilauncher](https://github.day/resources/vilauncher) | 716 | [Repository](https://github.com/dazacode/vilauncher) |
-| 6 | [ZiZc3/VI-Patch](https://github.day/resources/vi-patch) | 710 | [Repository](https://github.com/ZiZc3/VI-Patch) |
-| 7 | [suoha888/Trader-Archives](https://github.day/resources/trader-archives) | 611 | [Repository](https://github.com/suoha888/Trader-Archives) |
-| 8 | [swipt-automation/swipt](https://github.day/resources/swipt) | 597 | [Repository](https://github.com/swipt-automation/swipt) |
-| 9 | [Efeckc17/simple-todo-c](https://github.day/resources/simple-todo-c) | 575 | [Repository](https://github.com/Efeckc17/simple-todo-c) |
-| 10 | [automoto/gg-scale](https://github.day/resources/gg-scale) | 573 | [Repository](https://github.com/automoto/gg-scale) |
+| 1 | [HenryNdubuaku/cognition-compendium](https://github.day/resources/cognition-compendium) | 7,789 | [Repository](https://github.com/HenryNdubuaku/cognition-compendium) |
+| 2 | [clipy-recorder/clipy](https://github.day/resources/clipy-clipy-recorder) | 1,473 | [Repository](https://github.com/clipy-recorder/clipy) |
+| 3 | [beautifulrem/tdl-next](https://github.day/resources/tdl-next) | 1,014 | [Repository](https://github.com/beautifulrem/tdl-next) |
+| 4 | [mattzcarey/everystate](https://github.day/resources/everystate) | 748 | [Repository](https://github.com/mattzcarey/everystate) |
+| 5 | [electricsheephq/lcm-x](https://github.day/resources/lcm-x) | 700 | [Repository](https://github.com/electricsheephq/lcm-x) |
+| 6 | [elboletaire/manga-downloader](https://github.day/resources/manga-downloader-elboletaire) | 596 | [Repository](https://github.com/elboletaire/manga-downloader) |
+| 7 | [gokayfem/glsl-studies](https://github.day/resources/glsl-studies) | 582 | [Repository](https://github.com/gokayfem/glsl-studies) |
+| 8 | [Mashiro0619/PerPay](https://github.day/resources/perpay) | 552 | [Repository](https://github.com/Mashiro0619/PerPay) |
+| 9 | [SamuelZ12/research-sources](https://github.day/resources/research-sources) | 548 | [Repository](https://github.com/SamuelZ12/research-sources) |
+| 10 | [erkamyaman/rea-games](https://github.day/resources/rea-games) | 541 | [Repository](https://github.com/erkamyaman/rea-games) |

@@ -2,57 +2,57 @@
 
 [开源序（github.day）](https://github.day/zh) 每日独立整理 GitHub 热门项目、实测 Star 增长和新收录项目。
 
-[English](README.en.md) · [本期存档](archive/2026/12/2026-12-13.md) · [历史归档](archive/)
+[English](README.en.md) · [本期存档](archive/2026/12/2026-12-14.md) · [历史归档](archive/)
 
-## 2026-12-13 · 每日热门
+## 2026-12-14 · 每日热门
 
-[当期原文](https://github.day/zh/daily/2026-12-13)
+[当期原文](https://github.day/zh/daily/2026-12-14)
 
 ### 当日解读
 
-在本站当天可比较的实测记录中，Star 净增最多的项目属于智能体类。tiann/iDroid 相较前一天的实测记录净增 1902 颗 Star。站内介绍：打开一个应用，你就进入了 iOS。atomsprout/vphone-windows 是本站当天首次收录的项目，当日记录为 2085 颗 Star。站内介绍：在 x86-64 Windows 上以窗口应用运行完整 iOS：在 QEMU 上模拟虚拟 iPhone，通过 Vulkan 进行 GPU 渲染。
+在本站当天可比较的实测记录中，Star 净增最多的项目属于框架和 SDK类。wrong-nebula/sculta 相较前一天的实测记录净增 3858 颗 Star。站内介绍：一个 1.2 MB 的纯 Rust 重写版无头 Blender，专为 AI 智能体打造——3D B-rep 建模引擎、CLI 和 MCP 服务器。DietrichGebert/ponytail 进入 GitHub 当天的热门榜，排在第 2 位。站内介绍：Ponytail 是一份供 AI 智能体使用的提示词。
 
 ### GitHub 热门
 
 | # | 项目 | 当期 Star | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [mksglu/context-mode](https://github.day/zh/resources/context-mode) | +1,274 | [原仓库](https://github.com/mksglu/context-mode) |
-| 2 | [zed-industries/gpui](https://github.day/zh/resources/gpui) | +649 | [原仓库](https://github.com/zed-industries/gpui) |
-| 3 | [langbot-app/LangBot](https://github.day/zh/resources/langbot) | +927 | [原仓库](https://github.com/langbot-app/LangBot) |
-| 4 | [BaaRai/ARTEX](https://github.day/zh/resources/artex-baarai) | +1,090 | [原仓库](https://github.com/BaaRai/ARTEX) |
-| 5 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.day/zh/resources/pathofbuilding-poe2) | +108 | [原仓库](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) |
-| 6 | [cloudflare/security-audit-skill](https://github.day/zh/resources/security-audit-skill) | +1,416 | [原仓库](https://github.com/cloudflare/security-audit-skill) |
-| 7 | [koala73/worldmonitor](https://github.day/zh/resources/worldmonitor) | +607 | [原仓库](https://github.com/koala73/worldmonitor) |
-| 8 | [CopilotKit/OpenBot](https://github.day/zh/resources/openbot) | +229 | [原仓库](https://github.com/CopilotKit/OpenBot) |
-| 9 | [NousResearch/hermes-agent](https://github.day/zh/resources/hermes-agent) | +342 | [原仓库](https://github.com/NousResearch/hermes-agent) |
-| 10 | [DietrichGebert/ponytail](https://github.day/zh/resources/ponytail) | +1,109 | [原仓库](https://github.com/DietrichGebert/ponytail) |
+| 1 | [mksglu/context-mode](https://github.day/zh/resources/context-mode) | +1,059 | [原仓库](https://github.com/mksglu/context-mode) |
+| 2 | [DietrichGebert/ponytail](https://github.day/zh/resources/ponytail) | +1,316 | [原仓库](https://github.com/DietrichGebert/ponytail) |
+| 3 | [cloudflare/security-audit-skill](https://github.day/zh/resources/security-audit-skill) | +820 | [原仓库](https://github.com/cloudflare/security-audit-skill) |
+| 4 | [twobirdsfly/Hentai-Park](https://github.day/zh/resources/hentai-park) | +1,646 | [原仓库](https://github.com/twobirdsfly/Hentai-Park) |
+| 5 | [koala73/worldmonitor](https://github.day/zh/resources/worldmonitor) | +604 | [原仓库](https://github.com/koala73/worldmonitor) |
+| 6 | [KeygraphHQ/shannon](https://github.day/zh/resources/shannon) | +83 | [原仓库](https://github.com/KeygraphHQ/shannon) |
+| 7 | [AlexsJones/llmfit](https://github.day/zh/resources/llmfit) | +202 | [原仓库](https://github.com/AlexsJones/llmfit) |
+| 8 | [NousResearch/hermes-agent](https://github.day/zh/resources/hermes-agent) | +576 | [原仓库](https://github.com/NousResearch/hermes-agent) |
+| 9 | [shiyu-coder/Kronos](https://github.day/zh/resources/kronos) | +67 | [原仓库](https://github.com/shiyu-coder/Kronos) |
+| 10 | [MervinPraison/PraisonAI](https://github.day/zh/resources/praisonai) | +31 | [原仓库](https://github.com/MervinPraison/PraisonAI) |
 
 ### 增长最快
 
 | # | 项目 | 实测单日新增 Star | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [ccch1mneyyy/dsh-Go](https://github.day/zh/resources/dsh-go) | +2,551 | [原仓库](https://github.com/ccch1mneyyy/dsh-Go) |
-| 2 | [skuza-oss/vodka](https://github.day/zh/resources/vodka) | +2,354 | [原仓库](https://github.com/skuza-oss/vodka) |
-| 3 | [stablyai/orca](https://github.day/zh/resources/orca) | +1,906 | [原仓库](https://github.com/stablyai/orca) |
-| 4 | [tiann/iDroid](https://github.day/zh/resources/idroid) | +1,902 | [原仓库](https://github.com/tiann/iDroid) |
-| 5 | [twobirdsfly/Hentai-Park](https://github.day/zh/resources/hentai-park) | +1,628 | [原仓库](https://github.com/twobirdsfly/Hentai-Park) |
-| 6 | [Ray-lea/Argus](https://github.day/zh/resources/argus-ray-lea) | +1,526 | [原仓库](https://github.com/Ray-lea/Argus) |
-| 7 | [gelenmedya/rustyfiles](https://github.day/zh/resources/rustyfiles) | +1,344 | [原仓库](https://github.com/gelenmedya/rustyfiles) |
-| 8 | [Koimsurai/Arke](https://github.day/zh/resources/arke) | +1,258 | [原仓库](https://github.com/Koimsurai/Arke) |
-| 9 | [DietrichGebert/ponytail](https://github.day/zh/resources/ponytail) | +1,212 | [原仓库](https://github.com/DietrichGebert/ponytail) |
-| 10 | [wrong-nebula/sculta](https://github.day/zh/resources/forma-wrong-nebula) | +1,207 | [原仓库](https://github.com/wrong-nebula/sculta) |
+| 1 | [wrong-nebula/sculta](https://github.day/zh/resources/forma-wrong-nebula) | +3,858 | [原仓库](https://github.com/wrong-nebula/sculta) |
+| 2 | [heygen-com/hyperframes](https://github.day/zh/resources/hyperframes) | +2,610 | [原仓库](https://github.com/heygen-com/hyperframes) |
+| 3 | [stablyai/orca](https://github.day/zh/resources/orca) | +2,391 | [原仓库](https://github.com/stablyai/orca) |
+| 4 | [ccch1mneyyy/dsh-Go](https://github.day/zh/resources/dsh-go) | +2,390 | [原仓库](https://github.com/ccch1mneyyy/dsh-Go) |
+| 5 | [skuza-oss/vodka](https://github.day/zh/resources/vodka) | +2,315 | [原仓库](https://github.com/skuza-oss/vodka) |
+| 6 | [Ray-lea/Argus](https://github.day/zh/resources/argus-ray-lea) | +2,215 | [原仓库](https://github.com/Ray-lea/Argus) |
+| 7 | [twobirdsfly/Hentai-Park](https://github.day/zh/resources/hentai-park) | +2,118 | [原仓库](https://github.com/twobirdsfly/Hentai-Park) |
+| 8 | [gelenmedya/rustyfiles](https://github.day/zh/resources/rustyfiles) | +1,587 | [原仓库](https://github.com/gelenmedya/rustyfiles) |
+| 9 | [tiann/iDroid](https://github.day/zh/resources/idroid) | +1,473 | [原仓库](https://github.com/tiann/iDroid) |
+| 10 | [Koimsurai/Arke](https://github.day/zh/resources/arke) | +1,402 | [原仓库](https://github.com/Koimsurai/Arke) |
 
 ### 新收录亮点
 
 | # | 项目 | 收录时页面所列 Star | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [Hithink-Tech-Org/Financial-API](https://github.day/zh/resources/financial-api) | 5,272 | [原仓库](https://github.com/Hithink-Tech-Org/Financial-API) |
-| 2 | [mini-software/Luovell](https://github.day/zh/resources/luovell) | 3,677 | [原仓库](https://github.com/mini-software/Luovell) |
-| 3 | [opensetlabs/openset-llm](https://github.day/zh/resources/openset-llm) | 2,963 | [原仓库](https://github.com/opensetlabs/openset-llm) |
-| 4 | [atomsprout/vphone-windows](https://github.day/zh/resources/vphone-windows) | 2,085 | [原仓库](https://github.com/atomsprout/vphone-windows) |
-| 5 | [ACE-Music/ACE-Music-V1-Flash](https://github.day/zh/resources/ace-music-v1-flash) | 1,359 | [原仓库](https://github.com/ACE-Music/ACE-Music-V1-Flash) |
-| 6 | [anomalyco/blood](https://github.day/zh/resources/blood) | 1,180 | [原仓库](https://github.com/anomalyco/blood) |
-| 7 | [nsgo-dev/nsgo](https://github.day/zh/resources/nsgo) | 1,072 | [原仓库](https://github.com/nsgo-dev/nsgo) |
-| 8 | [0xkaka/homeport](https://github.day/zh/resources/homeport) | 978 | [原仓库](https://github.com/0xkaka/homeport) |
-| 9 | [farbodtavakkoli/OTel](https://github.day/zh/resources/otel) | 905 | [原仓库](https://github.com/farbodtavakkoli/OTel) |
-| 10 | [Jaksenc/icon-design](https://github.day/zh/resources/icon-design) | 667 | [原仓库](https://github.com/Jaksenc/icon-design) |
+| 1 | [pmndre/pine](https://github.day/zh/resources/pine-pmndre) | 848 | [原仓库](https://github.com/pmndre/pine) |
+| 2 | [ShintoKosei/Opusetta](https://github.day/zh/resources/opusetta) | 831 | [原仓库](https://github.com/ShintoKosei/Opusetta) |
+| 3 | [erick-hj010/vpngate-auto-sub](https://github.day/zh/resources/vpngate-auto-sub) | 815 | [原仓库](https://github.com/erick-hj010/vpngate-auto-sub) |
+| 4 | [mikutyan4/P-Accept](https://github.day/zh/resources/p-accept) | 784 | [原仓库](https://github.com/mikutyan4/P-Accept) |
+| 5 | [huami1314/Facet](https://github.day/zh/resources/facet-huami1314) | 742 | [原仓库](https://github.com/huami1314/Facet) |
+| 6 | [derekfuture/livebook](https://github.day/zh/resources/livebook-derekfuture) | 690 | [原仓库](https://github.com/derekfuture/livebook) |
+| 7 | [HamRadioDude/NanoVNA-DipStick](https://github.day/zh/resources/nanovna-dipstick) | 607 | [原仓库](https://github.com/HamRadioDude/NanoVNA-DipStick) |
+| 8 | [mingzi206-gh/GemBridge](https://github.day/zh/resources/gembridge) | 596 | [原仓库](https://github.com/mingzi206-gh/GemBridge) |
+| 9 | [sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.day/zh/resources/ai-filmmaking-camera-control-seedance-2-5) | 593 | [原仓库](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) |
+| 10 | [lovisdotio/cloud-lab](https://github.day/zh/resources/cloud-lab) | 555 | [原仓库](https://github.com/lovisdotio/cloud-lab) |

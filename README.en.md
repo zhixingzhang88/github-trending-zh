@@ -2,57 +2,57 @@
 
 [github.day](https://github.day/zh) independently publishes daily GitHub trending projects, measured star gains and new catalog entries.
 
-[简体中文](README.md) · [Permalink](archive/2026/12/2026-12-23.md) · [Archive](archive/)
+[简体中文](README.md) · [Permalink](archive/2026/12/2026-12-24.md) · [Archive](archive/)
 
-## 2026-12-23 · Daily digest
+## 2026-12-24 · Daily digest
 
-[Source edition](https://github.day/daily/2026-12-23)
+[Source edition](https://github.day/daily/2026-12-24)
 
-### Daily summary
+### Today’s edition
 
-NVIDIA/NOCA tops GitHub Trending with +2,518 stars this period. The fastest measured riser is stablyai/orca, up 2,879 stars in a day. The catalog first listed 58 repositories on this date.
+The project with the largest observed Star gain in today’s comparable records belongs to the frameworks and SDKs category. anomalyco/blood gained 3600 Stars between consecutive daily observations. Catalog description: A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. Leonxlnx/cinetic gained 1177 Stars between consecutive daily observations. Catalog description: cinetic makes cinematic launch films, update videos, and motion design from code, directed by your coding agent.
 
 ### GitHub Trending
 
 | # | Project | Trending period stars | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [NVIDIA/NOCA](https://github.day/resources/noca) | +2,518 | [Repository](https://github.com/NVIDIA/NOCA) |
-| 2 | [google/GNM](https://github.day/resources/gnm) | +2,312 | [Repository](https://github.com/google/GNM) |
-| 3 | [deepseek-ai/3FS](https://github.day/resources/3fs) | +568 | [Repository](https://github.com/deepseek-ai/3FS) |
-| 4 | [kalil0321/reverse-api-engineer](https://github.day/resources/reverse-api-engineer) | +324 | [Repository](https://github.com/kalil0321/reverse-api-engineer) |
-| 5 | [google/skills](https://github.day/resources/skills-google) | +117 | [Repository](https://github.com/google/skills) |
-| 6 | [HKUDS/Vibe-Trading](https://github.day/resources/vibe-trading) | +838 | [Repository](https://github.com/HKUDS/Vibe-Trading) |
-| 7 | [NVIDIA/garak](https://github.day/resources/garak) | +1,025 | [Repository](https://github.com/NVIDIA/garak) |
-| 8 | [google-research/harness2](https://github.day/resources/harness2) | +510 | [Repository](https://github.com/google-research/harness2) |
-| 9 | [alibaba/open-code-review](https://github.day/resources/open-code-review) | +63 | [Repository](https://github.com/alibaba/open-code-review) |
-| 10 | [openhackai/OpenHack](https://github.day/resources/openhack-openhackai) | +1,089 | [Repository](https://github.com/openhackai/OpenHack) |
+| 1 | [mlflow/mlflow](https://github.day/resources/mlflow) | +14 | [Repository](https://github.com/mlflow/mlflow) |
+| 2 | [pydantic/pydantic](https://github.day/resources/pydantic) | +34 | [Repository](https://github.com/pydantic/pydantic) |
+| 3 | [apache/kafka](https://github.day/resources/kafka) | +17 | [Repository](https://github.com/apache/kafka) |
+| 4 | [solidjs/solid](https://github.day/resources/solid) | +1 | [Repository](https://github.com/solidjs/solid) |
+| 5 | [sveltejs/svelte](https://github.day/resources/svelte) | +24 | [Repository](https://github.com/sveltejs/svelte) |
+| 6 | [golang/go](https://github.day/resources/go-golang) | +45 | [Repository](https://github.com/golang/go) |
+| 7 | [dmlc/xgboost](https://github.day/resources/xgboost) | +5 | [Repository](https://github.com/dmlc/xgboost) |
+| 8 | [vllm-project/vllm](https://github.day/resources/vllm) | +55 | [Repository](https://github.com/vllm-project/vllm) |
+| 9 | [n8n-io/n8n](https://github.day/resources/n8n) | +139 | [Repository](https://github.com/n8n-io/n8n) |
+| 10 | [electron/electron](https://github.day/resources/electron) | +17 | [Repository](https://github.com/electron/electron) |
 
 ### Fastest growing
 
 | # | Project | Measured daily star gain | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [stablyai/orca](https://github.day/resources/orca) | +2,879 | [Repository](https://github.com/stablyai/orca) |
-| 2 | [NVIDIA/NOCA](https://github.day/resources/noca) | +2,492 | [Repository](https://github.com/NVIDIA/NOCA) |
-| 3 | [the-shop/mitnc](https://github.day/resources/mitnc) | +2,367 | [Repository](https://github.com/the-shop/mitnc) |
-| 4 | [Ray-lea/Argus](https://github.day/resources/argus-ray-lea) | +1,776 | [Repository](https://github.com/Ray-lea/Argus) |
-| 5 | [walidboulanouar/freefall](https://github.day/resources/freefall) | +1,658 | [Repository](https://github.com/walidboulanouar/freefall) |
-| 6 | [Leonxlnx/cinetic](https://github.day/resources/cinetic) | +1,614 | [Repository](https://github.com/Leonxlnx/cinetic) |
-| 7 | [google/GNM](https://github.day/resources/gnm) | +1,555 | [Repository](https://github.com/google/GNM) |
-| 8 | [ccch1mneyyy/dsh-Go](https://github.day/resources/dsh-go) | +1,537 | [Repository](https://github.com/ccch1mneyyy/dsh-Go) |
-| 9 | [Koimsurai/Arke](https://github.day/resources/arke) | +1,220 | [Repository](https://github.com/Koimsurai/Arke) |
-| 10 | [kalil0321/reverse-api-engineer](https://github.day/resources/reverse-api-engineer) | +1,135 | [Repository](https://github.com/kalil0321/reverse-api-engineer) |
+| 1 | [anomalyco/blood](https://github.day/resources/blood) | +3,600 | [Repository](https://github.com/anomalyco/blood) |
+| 2 | [stablyai/orca](https://github.day/resources/orca) | +2,924 | [Repository](https://github.com/stablyai/orca) |
+| 3 | [HuhDept/WinRust](https://github.day/resources/winrust) | +2,576 | [Repository](https://github.com/HuhDept/WinRust) |
+| 4 | [NVIDIA/NOCA](https://github.day/resources/noca) | +2,296 | [Repository](https://github.com/NVIDIA/NOCA) |
+| 5 | [Ray-lea/Argus](https://github.day/resources/argus-ray-lea) | +1,740 | [Repository](https://github.com/Ray-lea/Argus) |
+| 6 | [LewisOrton/tailremote](https://github.day/resources/tailremote) | +1,635 | [Repository](https://github.com/LewisOrton/tailremote) |
+| 7 | [walidboulanouar/freefall](https://github.day/resources/freefall) | +1,408 | [Repository](https://github.com/walidboulanouar/freefall) |
+| 8 | [the-shop/mitnc](https://github.day/resources/mitnc) | +1,381 | [Repository](https://github.com/the-shop/mitnc) |
+| 9 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.day/resources/ui-ux-pro-max-skill) | +1,196 | [Repository](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| 10 | [Leonxlnx/cinetic](https://github.day/resources/cinetic) | +1,177 | [Repository](https://github.com/Leonxlnx/cinetic) |
 
 ### New listing highlights
 
 | # | Project | Stars shown in the edition | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [Moh4696/300-free-resource-websites](https://github.day/resources/300-free-resource-websites) | 2,277 | [Repository](https://github.com/Moh4696/300-free-resource-websites) |
-| 2 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.day/resources/anime-ai-image-video-generator) | 2,237 | [Repository](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) |
-| 3 | [copymuse/iReloc](https://github.day/resources/ireloc) | 1,448 | [Repository](https://github.com/copymuse/iReloc) |
-| 4 | [RxinnotRstar/Rxinns-video-museum](https://github.day/resources/rxinns-video-museum) | 1,076 | [Repository](https://github.com/RxinnotRstar/Rxinns-video-museum) |
-| 5 | [qybaihe/skyphone](https://github.day/resources/skyphone) | 826 | [Repository](https://github.com/qybaihe/skyphone) |
-| 6 | [chenhg5/linker](https://github.day/resources/linker-chenhg5) | 695 | [Repository](https://github.com/chenhg5/linker) |
-| 7 | [rix1337/Quasarr](https://github.day/resources/quasarr) | 687 | [Repository](https://github.com/rix1337/Quasarr) |
-| 8 | [0xCodez/cleanly](https://github.day/resources/cleanly) | 669 | [Repository](https://github.com/0xCodez/cleanly) |
-| 9 | [JoasASantos/artex-arsenal-kit](https://github.day/resources/artex-arsenal-kit) | 649 | [Repository](https://github.com/JoasASantos/artex-arsenal-kit) |
-| 10 | [OsmiumRemote/Osmium](https://github.day/resources/osmium) | 593 | [Repository](https://github.com/OsmiumRemote/Osmium) |
+| 1 | [51bodila/all-uncensored-ai](https://github.day/resources/all-uncensored-ai) | 8,548 | [Repository](https://github.com/51bodila/all-uncensored-ai) |
+| 2 | [51bodila/quant-trading-math](https://github.day/resources/quant-trading-math) | 4,160 | [Repository](https://github.com/51bodila/quant-trading-math) |
+| 3 | [21ar/open-ui](https://github.day/resources/open-ui-21ar) | 3,717 | [Repository](https://github.com/21ar/open-ui) |
+| 4 | [PycKamil/skyfall](https://github.day/resources/skyfall) | 2,088 | [Repository](https://github.com/PycKamil/skyfall) |
+| 5 | [OSINTVerseHQ/Social-Media-OSINT-Tools-Collection](https://github.day/resources/social-media-osint-tools-collection) | 2,027 | [Repository](https://github.com/OSINTVerseHQ/Social-Media-OSINT-Tools-Collection) |
+| 6 | [localtonet/elio](https://github.day/resources/elio-localtonet) | 1,916 | [Repository](https://github.com/localtonet/elio) |
+| 7 | [scrolltide/ai-studio-skill](https://github.day/resources/ai-studio-skill) | 1,834 | [Repository](https://github.com/scrolltide/ai-studio-skill) |
+| 8 | [sunbird-tools/sunbird](https://github.day/resources/sunbird) | 1,823 | [Repository](https://github.com/sunbird-tools/sunbird) |
+| 9 | [51bodila/101-percent-of-astra-6.3](https://github.day/resources/101-percent-of-astra-6-3) | 1,562 | [Repository](https://github.com/51bodila/101-percent-of-astra-6.3) |
+| 10 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.day/resources/biosignal-guided-llm-reinforcement-learning) | 1,313 | [Repository](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) |

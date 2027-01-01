@@ -2,57 +2,57 @@
 
 [github.day](https://github.day/zh) independently publishes daily GitHub trending projects, measured star gains and new catalog entries.
 
-[简体中文](README.md) · [Permalink](archive/2026/12/2026-12-30.md) · [Archive](archive/)
+[简体中文](README.md) · [Permalink](archive/2026/12/2026-12-31.md) · [Archive](archive/)
 
-## 2026-12-30 · Daily digest
+## 2026-12-31 · Daily digest
 
-[Source edition](https://github.day/daily/2026-12-30)
+[Source edition](https://github.day/daily/2026-12-31)
 
 ### Today’s edition
 
-The project with the largest observed Star gain in today’s comparable records belongs to the frameworks and SDKs category. Panniantong/Agent-Reach gained 1621 Stars between consecutive daily observations. Catalog description: Agent Reach lets AI agents search and read content on platforms including X, Reddit, YouTube, and Xiaohongshu. AliSharjeell/BUADive was first cataloged today with 1050 recorded Stars. Catalog description: Ultra Fast Computer Use Agent Built in Rust.
+The project with the largest observed Star gain in today’s comparable records belongs to the frameworks and SDKs category. BitterSecurity/Decepticon gained 1623 Stars between consecutive daily observations. Catalog description: Decepticon is an autonomous agent for red-team security assessments. colombo-77/Trapman was first cataloged today with 911 recorded Stars. Catalog description: Endless honeypot maze for AI attack agents.
 
 ### GitHub Trending
 
 | # | Project | Trending period stars | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [0x0funky/agent-sprite-forge](https://github.day/resources/agent-sprite-forge) | +2,086 | [Repository](https://github.com/0x0funky/agent-sprite-forge) |
-| 2 | [BitterSecurity/Decepticon](https://github.day/resources/decepticon) | +2,508 | [Repository](https://github.com/BitterSecurity/Decepticon) |
-| 3 | [Thysrael/Horizon](https://github.day/resources/horizon-thysrael) | +1,197 | [Repository](https://github.com/Thysrael/Horizon) |
-| 4 | [thisnick/agent-wechat](https://github.day/resources/agent-wechat) | +1,877 | [Repository](https://github.com/thisnick/agent-wechat) |
-| 5 | [shinyobjectz/raea](https://github.day/resources/raea) | +295 | [Repository](https://github.com/shinyobjectz/raea) |
-| 6 | [infiniflow/ragflow](https://github.day/resources/ragflow) | +280 | [Repository](https://github.com/infiniflow/ragflow) |
-| 7 | [Panniantong/Agent-Reach](https://github.day/resources/agent-reach) | +1,676 | [Repository](https://github.com/Panniantong/Agent-Reach) |
-| 8 | [mattpocock/skills](https://github.day/resources/skills-mattpocock) | +1,134 | [Repository](https://github.com/mattpocock/skills) |
-| 9 | [pbakaus/impeccable](https://github.day/resources/impeccable) | +561 | [Repository](https://github.com/pbakaus/impeccable) |
-| 10 | [HeyPuter/everything](https://github.day/resources/everything) | +692 | [Repository](https://github.com/HeyPuter/everything) |
+| 1 | [cursor/plugins](https://github.day/resources/plugins) | +2,574 | [Repository](https://github.com/cursor/plugins) |
+| 2 | [0x0funky/agent-sprite-forge](https://github.day/resources/agent-sprite-forge) | +2,326 | [Repository](https://github.com/0x0funky/agent-sprite-forge) |
+| 3 | [mattpocock/skills](https://github.day/resources/skills-mattpocock) | +1,689 | [Repository](https://github.com/mattpocock/skills) |
+| 4 | [OpenBMB/VoxCPM](https://github.day/resources/voxcpm) | +495 | [Repository](https://github.com/OpenBMB/VoxCPM) |
+| 5 | [pbakaus/impeccable](https://github.day/resources/impeccable) | +1,065 | [Repository](https://github.com/pbakaus/impeccable) |
+| 6 | [BitterSecurity/Decepticon](https://github.day/resources/decepticon) | +2,052 | [Repository](https://github.com/BitterSecurity/Decepticon) |
+| 7 | [infiniflow/ragflow](https://github.day/resources/ragflow) | +635 | [Repository](https://github.com/infiniflow/ragflow) |
+| 8 | [thisnick/agent-wechat](https://github.day/resources/agent-wechat) | +1,024 | [Repository](https://github.com/thisnick/agent-wechat) |
+| 9 | [coreyhaines31/marketingskills](https://github.day/resources/marketingskills) | +313 | [Repository](https://github.com/coreyhaines31/marketingskills) |
+| 10 | [opendatalab/MinerU](https://github.day/resources/mineru) | +403 | [Repository](https://github.com/opendatalab/MinerU) |
 
 ### Fastest growing
 
 | # | Project | Measured daily star gain | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [dkaraush/tinyasr](https://github.day/resources/tinyasr) | +3,902 | [Repository](https://github.com/dkaraush/tinyasr) |
-| 2 | [anomalyco/blood](https://github.day/resources/blood) | +3,254 | [Repository](https://github.com/anomalyco/blood) |
-| 3 | [stablyai/orca](https://github.day/resources/orca) | +2,975 | [Repository](https://github.com/stablyai/orca) |
-| 4 | [cursor/plugins](https://github.day/resources/plugins) | +2,318 | [Repository](https://github.com/cursor/plugins) |
-| 5 | [0x0funky/agent-sprite-forge](https://github.day/resources/agent-sprite-forge) | +2,251 | [Repository](https://github.com/0x0funky/agent-sprite-forge) |
-| 6 | [BitterSecurity/Decepticon](https://github.day/resources/decepticon) | +2,125 | [Repository](https://github.com/BitterSecurity/Decepticon) |
-| 7 | [BaaRai/ARTEX](https://github.day/resources/artex-baarai) | +1,833 | [Repository](https://github.com/BaaRai/ARTEX) |
-| 8 | [Ray-lea/Argus](https://github.day/resources/argus-ray-lea) | +1,824 | [Repository](https://github.com/Ray-lea/Argus) |
-| 9 | [zhinea/tinydroid](https://github.day/resources/tinydroid) | +1,718 | [Repository](https://github.com/zhinea/tinydroid) |
-| 10 | [Panniantong/Agent-Reach](https://github.day/resources/agent-reach) | +1,621 | [Repository](https://github.com/Panniantong/Agent-Reach) |
+| 1 | [anomalyco/blood](https://github.day/resources/blood) | +5,505 | [Repository](https://github.com/anomalyco/blood) |
+| 2 | [dkaraush/tinyasr](https://github.day/resources/tinyasr) | +4,962 | [Repository](https://github.com/dkaraush/tinyasr) |
+| 3 | [stablyai/orca](https://github.day/resources/orca) | +2,865 | [Repository](https://github.com/stablyai/orca) |
+| 4 | [cursor/plugins](https://github.day/resources/plugins) | +2,197 | [Repository](https://github.com/cursor/plugins) |
+| 5 | [BitterSecurity/Decepticon](https://github.day/resources/decepticon) | +1,623 | [Repository](https://github.com/BitterSecurity/Decepticon) |
+| 6 | [0x0funky/agent-sprite-forge](https://github.day/resources/agent-sprite-forge) | +1,597 | [Repository](https://github.com/0x0funky/agent-sprite-forge) |
+| 7 | [Ray-lea/Argus](https://github.day/resources/argus-ray-lea) | +1,585 | [Repository](https://github.com/Ray-lea/Argus) |
+| 8 | [morluto/rea](https://github.day/resources/rea) | +1,562 | [Repository](https://github.com/morluto/rea) |
+| 9 | [BaaRai/ARTEX](https://github.day/resources/artex-baarai) | +1,526 | [Repository](https://github.com/BaaRai/ARTEX) |
+| 10 | [mattpocock/skills](https://github.day/resources/skills-mattpocock) | +1,502 | [Repository](https://github.com/mattpocock/skills) |
 
 ### New listing highlights
 
 | # | Project | Stars shown in the edition | GitHub |
 | ---: | --- | ---: | --- |
-| 1 | [jasersandi/AI-Girlfriend-Photo-Video-Generator](https://github.day/resources/ai-girlfriend-photo-video-generator) | 3,992 | [Repository](https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator) |
-| 2 | [zuhairhalawa/idorbite](https://github.day/resources/idorbite) | 2,466 | [Repository](https://github.com/zuhairhalawa/idorbite) |
-| 3 | [andrew-babo/gflow4ai](https://github.day/resources/gflow4ai) | 2,072 | [Repository](https://github.com/andrew-babo/gflow4ai) |
-| 4 | [NarYuki/Droidmony](https://github.day/resources/droidmony) | 1,766 | [Repository](https://github.com/NarYuki/Droidmony) |
-| 5 | [OmniDocX/PolyglotPDF](https://github.day/resources/polyglotpdf) | 1,322 | [Repository](https://github.com/OmniDocX/PolyglotPDF) |
-| 6 | [zuhairhalawa/ReadmeProof](https://github.day/resources/readmeproof) | 1,148 | [Repository](https://github.com/zuhairhalawa/ReadmeProof) |
-| 7 | [AliSharjeell/BUADive](https://github.day/resources/buadive) | 1,050 | [Repository](https://github.com/AliSharjeell/BUADive) |
-| 8 | [zuhairhalawa/CIFirstAid](https://github.day/resources/cifirstaid) | 976 | [Repository](https://github.com/zuhairhalawa/CIFirstAid) |
-| 9 | [CircuitGuide/MFG-Unlocker-DLSS](https://github.day/resources/mfg-unlocker-dlss-circuitguide) | 951 | [Repository](https://github.com/CircuitGuide/MFG-Unlocker-DLSS) |
-| 10 | [nassim-arifette/mobile-runner](https://github.day/resources/mobile-runner) | 884 | [Repository](https://github.com/nassim-arifette/mobile-runner) |
+| 1 | [DeadInternetStudios/wet-pixels](https://github.day/resources/wet-pixels) | 2,433 | [Repository](https://github.com/DeadInternetStudios/wet-pixels) |
+| 2 | [yushu-ing/MacOverseas](https://github.day/resources/macoverseas) | 2,042 | [Repository](https://github.com/yushu-ing/MacOverseas) |
+| 3 | [ThingBoot/thingboot-device-esp-idf-sdk](https://github.day/resources/thingboot-device-esp-idf-sdk) | 1,615 | [Repository](https://github.com/ThingBoot/thingboot-device-esp-idf-sdk) |
+| 4 | [ubden/coff.dev](https://github.day/resources/coff-dev) | 1,572 | [Repository](https://github.com/ubden/coff.dev) |
+| 5 | [SmokeSpinnerLine19/GTA-6-KytyPS5-GTA6-GTAVI](https://github.day/resources/gta-6-kytyps5-gta6-gtavi-smokespinnerline19) | 1,054 | [Repository](https://github.com/SmokeSpinnerLine19/GTA-6-KytyPS5-GTA6-GTAVI) |
+| 6 | [modulegumshoeyell/Rob-Run-Cheats](https://github.day/resources/rob-run-cheats-modulegumshoeyell) | 1,035 | [Repository](https://github.com/modulegumshoeyell/Rob-Run-Cheats) |
+| 7 | [SamuraiServant/roblox-solara](https://github.day/resources/roblox-solara-samuraiservant) | 1,034 | [Repository](https://github.com/SamuraiServant/roblox-solara) |
+| 8 | [perfree/deskglaze](https://github.day/resources/deskglaze) | 1,028 | [Repository](https://github.com/perfree/deskglaze) |
+| 9 | [colombo-77/Trapman](https://github.day/resources/trapman) | 911 | [Repository](https://github.com/colombo-77/Trapman) |
+| 10 | [LeoBernazzoli/co-op](https://github.day/resources/co-op) | 872 | [Repository](https://github.com/LeoBernazzoli/co-op) |
